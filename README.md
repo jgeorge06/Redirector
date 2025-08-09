@@ -42,7 +42,7 @@ For Software:
 Shows the webpage to which the app redirects
 
 ![Console](Documentation\2.png)
-*Add caption explaining what this shows*
+Shows the console logs of the extention
 
 
 ### Project Demo
